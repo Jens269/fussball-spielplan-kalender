@@ -294,4 +294,18 @@ URL:https://www.fussball.de/spiel/sv-holthausen-biene-ii-sv-olympia-laxten-
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:82d3bd08a8aedf3749a93178dd009a08d8daed0d52b4cae64a203ab11fe90feb@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261117T140945Z
+DTSTART;TZID=Europe/Berlin:20270516T130000
+DTEND;TZID=Europe/Berlin:20270516T144500
+SUMMARY:ASV Altenlingen II - SV Holthausen Biene II
+DESCRIPTION:Wettbewerb: Kreisliga\nhttps://www.fussball.de/spiel/asv-altenl
+ ingen-ii-sv-holthausen-biene-ii/-/spiel/0317I0VJJ8000000VS5489BTVU7GTVLE
+URL:https://www.fussball.de/spiel/asv-altenlingen-ii-sv-holthausen-biene-ii
+ /-/spiel/0317I0VJJ8000000VS5489BTVU7GTVLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

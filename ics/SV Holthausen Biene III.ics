@@ -272,4 +272,19 @@ URL:https://www.fussball.de/spiel/sv-holthausen-biene-iii-tus-lingen-2/-/sp
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:ed705a6cdffcf545dac75bbce632176903704827de460467b17e121b579fa9c6@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261117T140945Z
+DTSTART;TZID=Europe/Berlin:20270516T150000
+DTEND;TZID=Europe/Berlin:20270516T164500
+SUMMARY:SV Holthausen Biene III - SuS Darme 1926 e.V. 2
+DESCRIPTION:Wettbewerb: 2.Kreisklasse\nhttps://www.fussball.de/spiel/sv-hol
+ thausen-biene-iii-sus-darme-1926-ev-2/-/spiel/0317I2TD3S000000VS5489BTVU7G
+ TVLE
+URL:https://www.fussball.de/spiel/sv-holthausen-biene-iii-sus-darme-1926-ev
+ -2/-/spiel/0317I2TD3S000000VS5489BTVU7GTVLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
