@@ -170,14 +170,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b3a05b1d868491e8d069dbfde5df5122fa316920aa2a45665efddea5e8148172@fussba
  ll-spielplan-kalender
-DTSTAMP:20260919T091327Z
+DTSTAMP:20261120T135158Z
 DTSTART;TZID=Europe/Berlin:20261122T140000
 DTEND;TZID=Europe/Berlin:20261122T154500
-SUMMARY:SV Holthausen Biene II - BV Clusorth-Bramhar
-DESCRIPTION:Wettbewerb: Kreisliga\nhttps://www.fussball.de/spiel/sv-holthau
- sen-biene-ii-bv-clusorth-bramhar/-/spiel/0317I0VMUK000000VS5489BTVU7GTVLE
+SUMMARY:[Ausfall] SV Holthausen Biene II - BV Clusorth-Bramhar
+DESCRIPTION:Wettbewerb: Kreisliga\nStatus: Ausfall\nhttps://www.fussball.de
+ /spiel/sv-holthausen-biene-ii-bv-clusorth-bramhar/-/spiel/0317I0VMUK000000
+ VS5489BTVU7GTVLE
 URL:https://www.fussball.de/spiel/sv-holthausen-biene-ii-bv-clusorth-bramha
  r/-/spiel/0317I0VMUK000000VS5489BTVU7GTVLE
+STATUS:CANCELLED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:35af736916ce65e305348cc7d4eed5ae9ea98a87375861c699a400c689ba476a@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261120T135158Z
+DTSTART;TZID=Europe/Berlin:20270228T130000
+DTEND;TZID=Europe/Berlin:20270228T144500
+SUMMARY:SV Vorwärts Nordhorn III - SV Holthausen Biene II
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
+ piel/sv-vorwaerts-nordhorn-iii-sv-holthausen-biene-ii/-/spiel/032OKV1Q8O00
+ 0000VS5489BTVSIO88SN
+URL:https://www.fussball.de/spiel/sv-vorwaerts-nordhorn-iii-sv-holthausen-b
+ iene-ii/-/spiel/032OKV1Q8O000000VS5489BTVSIO88SN
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -291,20 +307,6 @@ DESCRIPTION:Wettbewerb: Kreisliga\nhttps://www.fussball.de/spiel/sv-holthau
  sen-biene-ii-sv-olympia-laxten-ii/-/spiel/0317I0VJS8000000VS5489BTVU7GTVLE
 URL:https://www.fussball.de/spiel/sv-holthausen-biene-ii-sv-olympia-laxten-
  ii/-/spiel/0317I0VJS8000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:82d3bd08a8aedf3749a93178dd009a08d8daed0d52b4cae64a203ab11fe90feb@fussba
- ll-spielplan-kalender
-DTSTAMP:20261117T140945Z
-DTSTART;TZID=Europe/Berlin:20270516T130000
-DTEND;TZID=Europe/Berlin:20270516T144500
-SUMMARY:ASV Altenlingen II - SV Holthausen Biene II
-DESCRIPTION:Wettbewerb: Kreisliga\nhttps://www.fussball.de/spiel/asv-altenl
- ingen-ii-sv-holthausen-biene-ii/-/spiel/0317I0VJJ8000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/asv-altenlingen-ii-sv-holthausen-biene-ii
- /-/spiel/0317I0VJJ8000000VS5489BTVU7GTVLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
