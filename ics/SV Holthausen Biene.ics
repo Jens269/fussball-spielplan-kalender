@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2e6e868b54c71c9da6fed14158a46de735cb16af8e72a93c556b4c21c6e3306c@fussba
- ll-spielplan-kalender
-DTSTAMP:20260921T102632Z
-DTSTART;TZID=Europe/Berlin:20260920T150000
-DTEND;TZID=Europe/Berlin:20260920T164500
-SUMMARY:TuS Pewsum - SV Holthausen Biene (2:1)
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/tus-pewsu
- m-sv-holthausen-biene/-/spiel/0315MRNUD0000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/tus-pewsum-sv-holthausen-biene/-/spiel/03
- 15MRNUD0000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:2daba3156d5ea02c3078d78734abd44132cd04576bbabdc0ed0bc7e655291a7e@fussba
  ll-spielplan-kalender
 DTSTAMP:20260925T100225Z
@@ -169,10 +155,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e4ca6170be952e2190f347ed49a52a50b1ed373c8c1281315320f8dfbfc3c296@fussba
  ll-spielplan-kalender
-DTSTAMP:20260921T102632Z
+DTSTAMP:20261123T154342Z
 DTSTART;TZID=Europe/Berlin:20261122T150000
 DTEND;TZID=Europe/Berlin:20261122T164500
-SUMMARY:SC Melle 03 - SV Holthausen Biene
+SUMMARY:SC Melle 03 - SV Holthausen Biene (3:2)
 DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sc-melle-
  03-sv-holthausen-biene/-/spiel/0315MRO90G000000VS5489BTVU7GTVLE
 URL:https://www.fussball.de/spiel/sc-melle-03-sv-holthausen-biene/-/spiel/0
@@ -304,6 +290,20 @@ DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
  usen-biene-tv-dinklage/-/spiel/0315MRO4T8000000VS5489BTVU7GTVLE
 URL:https://www.fussball.de/spiel/sv-holthausen-biene-tv-dinklage/-/spiel/0
  315MRO4T8000000VS5489BTVU7GTVLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b82ad9d411f98327b9416209017987b92ed879f2144dc11de447da2e1c9e7cdf@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261123T154342Z
+DTSTART;TZID=Europe/Berlin:20270425T150000
+DTEND;TZID=Europe/Berlin:20270425T164500
+SUMMARY:SV Bevern - SV Holthausen Biene
+DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-bevern
+ -sv-holthausen-biene/-/spiel/0315MRO3U8000000VS5489BTVU7GTVLE
+URL:https://www.fussball.de/spiel/sv-bevern-sv-holthausen-biene/-/spiel/031
+ 5MRO3U8000000VS5489BTVU7GTVLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
