@@ -169,15 +169,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:000648622f9910a13acc8e3f89bc849fc432423d260b9667de7b09645d7fa991@fussba
  ll-spielplan-kalender
-DTSTAMP:20260925T100225Z
+DTSTAMP:20261127T144512Z
 DTSTART;TZID=Europe/Berlin:20261129T140000
 DTEND;TZID=Europe/Berlin:20261129T154500
-SUMMARY:SV Holthausen Biene - SV Altenoythe
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
- usen-biene-sv-altenoythe/-/spiel/0315MRO8LS000000VS5489BTVU7GTVLE
+SUMMARY:[Ausfall] SV Holthausen Biene - SV Altenoythe
+DESCRIPTION:Wettbewerb: Landesliga\nStatus: Ausfall\nhttps://www.fussball.d
+ e/spiel/sv-holthausen-biene-sv-altenoythe/-/spiel/0315MRO8LS000000VS5489BT
+ VU7GTVLE
 URL:https://www.fussball.de/spiel/sv-holthausen-biene-sv-altenoythe/-/spiel
  /0315MRO8LS000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
