@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2daba3156d5ea02c3078d78734abd44132cd04576bbabdc0ed0bc7e655291a7e@fussba
- ll-spielplan-kalender
-DTSTAMP:20260925T100225Z
-DTSTART;TZID=Europe/Berlin:20260924T193000
-DTEND;TZID=Europe/Berlin:20260924T211500
-SUMMARY:SV Alemannia Salzbergen - SV Holthausen Biene (3:2)
-DESCRIPTION:Wettbewerb: Bezirkspokal\nhttps://www.fussball.de/spiel/sv-alem
- annia-salzbergen-sv-holthausen-biene/-/spiel/031PDTS08C000000VS5489BTVT8K1
- 1BC
-URL:https://www.fussball.de/spiel/sv-alemannia-salzbergen-sv-holthausen-bie
- ne/-/spiel/031PDTS08C000000VS5489BTVT8K11BC
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:27f0a08aa761513dd68cec6c7c2815eb2cd4fe85ed481ad3db2ac0d455fffa35@fussba
  ll-spielplan-kalender
 DTSTAMP:20260928T113014Z
@@ -305,6 +290,20 @@ DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-bevern
  -sv-holthausen-biene/-/spiel/0315MRO3U8000000VS5489BTVU7GTVLE
 URL:https://www.fussball.de/spiel/sv-bevern-sv-holthausen-biene/-/spiel/031
  5MRO3U8000000VS5489BTVU7GTVLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e82ef1dcac8a5f3e90c42cf5bfd9efd6e6e5035944e13e00b269a0df6e6c8825@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261130T163805Z
+DTSTART;TZID=Europe/Berlin:20270502T150000
+DTEND;TZID=Europe/Berlin:20270502T164500
+SUMMARY:SV Holthausen Biene - BV Garrel
+DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
+ usen-biene-bv-garrel/-/spiel/0315MRO3IS000000VS5489BTVU7GTVLE
+URL:https://www.fussball.de/spiel/sv-holthausen-biene-bv-garrel/-/spiel/031
+ 5MRO3IS000000VS5489BTVU7GTVLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
