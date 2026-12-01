@@ -287,4 +287,18 @@ URL:https://www.fussball.de/spiel/sv-holthausen-biene-iii-sus-darme-1926-ev
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:0247e2807492c4e5f23f348727e9620b261933f12795ed3069fef9e1d7491d88@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261201T233146Z
+DTSTART;TZID=Europe/Berlin:20270530T150000
+DTEND;TZID=Europe/Berlin:20270530T164500
+SUMMARY:SV Listrup II - SV Holthausen Biene III
+DESCRIPTION:Wettbewerb: 2.Kreisklasse\nhttps://www.fussball.de/spiel/sv-lis
+ trup-ii-sv-holthausen-biene-iii/-/spiel/0317I2TCSC000000VS5489BTVU7GTVLE
+URL:https://www.fussball.de/spiel/sv-listrup-ii-sv-holthausen-biene-iii/-/s
+ piel/0317I2TCSC000000VS5489BTVU7GTVLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
