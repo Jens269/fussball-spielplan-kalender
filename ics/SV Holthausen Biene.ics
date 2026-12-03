@@ -196,6 +196,21 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:d77d6130df81a246dfcd9c21d78c79a9c8e09f3d6645b651ac9d8ecbb2d0dc5d@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261203T044024Z
+DTSTART;TZID=Europe/Berlin:20270227T140000
+DTEND;TZID=Europe/Berlin:20270227T154500
+SUMMARY:SG Freren - SV Holthausen Biene
+DESCRIPTION:Wettbewerb: Bezirksfreundschaftsspiele\nhttps://www.fussball.de
+ /spiel/sg-freren-sv-holthausen-biene/-/spiel/032SPCCCNS000000VS5489BTVV1E3
+ JJR
+URL:https://www.fussball.de/spiel/sg-freren-sv-holthausen-biene/-/spiel/032
+ SPCCCNS000000VS5489BTVV1E3JJR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:80ab32860e6b514ac9165dcb1c8fa1a5cc4a7fd62b859c423ce9e7f34f8f6a9a@fussba
  ll-spielplan-kalender
 DTSTAMP:20261026T104828Z
@@ -290,20 +305,6 @@ DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-bevern
  -sv-holthausen-biene/-/spiel/0315MRO3U8000000VS5489BTVU7GTVLE
 URL:https://www.fussball.de/spiel/sv-bevern-sv-holthausen-biene/-/spiel/031
  5MRO3U8000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:e82ef1dcac8a5f3e90c42cf5bfd9efd6e6e5035944e13e00b269a0df6e6c8825@fussba
- ll-spielplan-kalender
-DTSTAMP:20261130T163805Z
-DTSTART;TZID=Europe/Berlin:20270502T150000
-DTEND;TZID=Europe/Berlin:20270502T164500
-SUMMARY:SV Holthausen Biene - BV Garrel
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
- usen-biene-bv-garrel/-/spiel/0315MRO3IS000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/sv-holthausen-biene-bv-garrel/-/spiel/031
- 5MRO3IS000000VS5489BTVU7GTVLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
