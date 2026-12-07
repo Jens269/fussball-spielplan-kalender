@@ -167,6 +167,51 @@ STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:a225c018aff79fae9ebda352b9167859cfde7c344a9d236eeb4fb3952d94f9b7@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261207T164242Z
+DTSTART;TZID=Europe/Berlin:20261227T160000
+DTEND;TZID=Europe/Berlin:20261227T174500
+SUMMARY:BV Clusorth-Bramhar (FB\, H) - SV Holthausen Biene (FB\, H)
+DESCRIPTION:Wettbewerb: Hallen-Vereinsturnier\nhttps://www.fussball.de/spie
+ l/bv-clusorth-bramhar-sv-holthausen-biene/-/spiel/032U421L8S000000VS5489BU
+ VSA3K24A
+URL:https://www.fussball.de/spiel/bv-clusorth-bramhar-sv-holthausen-biene/-
+ /spiel/032U421L8S000000VS5489BUVSA3K24A
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3b3e0511d7e355d430e94e237de300ff380522278e541e1934077f98a35585ba@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261207T164242Z
+DTSTART;TZID=Europe/Berlin:20261227T181100
+DTEND;TZID=Europe/Berlin:20261227T195600
+SUMMARY:SV Holthausen Biene (FB\, H) - SV Eintracht Nordhorn II (FB\, H)
+DESCRIPTION:Wettbewerb: Hallen-Vereinsturnier\nhttps://www.fussball.de/spie
+ l/sv-holthausen-biene-sv-eintracht-nordhorn-ii/-/spiel/032U421L7G000000VS5
+ 489BUVSA3K24A
+URL:https://www.fussball.de/spiel/sv-holthausen-biene-sv-eintracht-nordhorn
+ -ii/-/spiel/032U421L7G000000VS5489BUVSA3K24A
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a982ee647e33c84a1e2a3ae02edfe5e89eca669d1412736c6408bb05ee2a3f7c@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261207T164242Z
+DTSTART;TZID=Europe/Berlin:20261227T192300
+DTEND;TZID=Europe/Berlin:20261227T210800
+SUMMARY:ASV Altenlingen (FB\, H) - SV Holthausen Biene (FB\, H)
+DESCRIPTION:Wettbewerb: Hallen-Vereinsturnier\nhttps://www.fussball.de/spie
+ l/asv-altenlingen-sv-holthausen-biene/-/spiel/032U421L80000000VS5489BUVSA3
+ K24A
+URL:https://www.fussball.de/spiel/asv-altenlingen-sv-holthausen-biene/-/spi
+ el/032U421L80000000VS5489BUVSA3K24A
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:5a6f85c62fe3f62d0beef8a028b92f9ddaf4b240acc28a30d453998d9b433f68@fussba
  ll-spielplan-kalender
 DTSTAMP:20261107T113302Z
@@ -263,48 +308,6 @@ DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
  usen-biene-tus-pewsum/-/spiel/0315MRO690000000VS5489BTVU7GTVLE
 URL:https://www.fussball.de/spiel/sv-holthausen-biene-tus-pewsum/-/spiel/03
  15MRO690000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:7302bfa15336ede613806cee5aaa85b53d2d320ca7653e367e7ebd52a2e038ea@fussba
- ll-spielplan-kalender
-DTSTAMP:20261109T133953Z
-DTSTART;TZID=Europe/Berlin:20270411T150000
-DTEND;TZID=Europe/Berlin:20270411T164500
-SUMMARY:SV GW Mühlen - SV Holthausen Biene
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-gw-mue
- hlen-sv-holthausen-biene/-/spiel/0315MRO540000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/sv-gw-muehlen-sv-holthausen-biene/-/spiel
- /0315MRO540000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:ce0204f67838cf05bf0fd858217f14bf47ae21987357eaf473a6285b2ae3ae03@fussba
- ll-spielplan-kalender
-DTSTAMP:20261116T132430Z
-DTSTART;TZID=Europe/Berlin:20270418T150000
-DTEND;TZID=Europe/Berlin:20270418T164500
-SUMMARY:SV Holthausen Biene - TV Dinklage
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
- usen-biene-tv-dinklage/-/spiel/0315MRO4T8000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/sv-holthausen-biene-tv-dinklage/-/spiel/0
- 315MRO4T8000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:b82ad9d411f98327b9416209017987b92ed879f2144dc11de447da2e1c9e7cdf@fussba
- ll-spielplan-kalender
-DTSTAMP:20261123T154342Z
-DTSTART;TZID=Europe/Berlin:20270425T150000
-DTEND;TZID=Europe/Berlin:20270425T164500
-SUMMARY:SV Bevern - SV Holthausen Biene
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-bevern
- -sv-holthausen-biene/-/spiel/0315MRO3U8000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/sv-bevern-sv-holthausen-biene/-/spiel/031
- 5MRO3U8000000VS5489BTVU7GTVLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
