@@ -171,6 +171,21 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:0ee2443601f19d834c23938651ddef6bcb740cd7ddf7b86235840ce3b02f7ef2@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261211T214426Z
+DTSTART;TZID=Europe/Berlin:20270219T193000
+DTEND;TZID=Europe/Berlin:20270219T211500
+SUMMARY:TSV Georgsdorf II - SV Holthausen Biene III
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
+ piel/tsv-georgsdorf-ii-sv-holthausen-biene-iii/-/spiel/032VE61MV4000000VS5
+ 489BTVV2QLM6T
+URL:https://www.fussball.de/spiel/tsv-georgsdorf-ii-sv-holthausen-biene-iii
+ /-/spiel/032VE61MV4000000VS5489BTVV2QLM6T
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:1cecf990c1b671d194624b1b04d2729ef7969960f161eba6ecb50a0282336ef8@fussba
  ll-spielplan-kalender
 DTSTAMP:20260908T092437Z
